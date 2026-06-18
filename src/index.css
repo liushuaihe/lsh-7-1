@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Noto Sans SC", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1F2937;
+  background-color: #FFFAF0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 rounded-2xl shadow-lg;
+  }
+  .btn-primary {
+    @apply bg-amber-primary hover:bg-amber-dark text-white font-medium px-6 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg active:scale-95;
+  }
+  .btn-secondary {
+    @apply bg-emerald-primary hover:bg-emerald-dark text-white font-medium px-6 py-2.5 rounded-full transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg active:scale-95;
+  }
+  .btn-outline {
+    @apply border-2 border-amber-primary text-amber-primary hover:bg-amber-primary hover:text-white font-medium px-6 py-2.5 rounded-full transition-all duration-200 active:scale-95;
+  }
+  .input-field {
+    @apply w-full px-4 py-2.5 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-primary/40 focus:border-amber-primary transition-all bg-white/80;
+  }
+  .tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-amber-50 text-amber-dark;
+  }
+  .tag-emerald {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-emerald-50 text-emerald-dark;
+  }
+}
+
+@layer utilities {
+  .stagger-1 { animation-delay: 100ms; }
+  .stagger-2 { animation-delay: 200ms; }
+  .stagger-3 { animation-delay: 300ms; }
+  .stagger-4 { animation-delay: 400ms; }
+  .stagger-5 { animation-delay: 500ms; }
+}

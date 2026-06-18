@@ -1,0 +1,1913 @@
+{
+  "users": [
+    {
+      "username": "张伟",
+      "email": "zhangwei@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangwei",
+      "bio": "资深前端工程师，擅长 React 和 Vue 开发，爱好摄影和徒步。",
+      "location": "北京市东城区",
+      "latitude": 39.9042,
+      "longitude": 116.4074,
+      "tags": [
+        "专业可靠",
+        "认真负责",
+        "沟通顺畅"
+      ],
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "摄影"
+      ],
+      "isVerified": true,
+      "reputationScore": 92,
+      "timeBalance": 128,
+      "completedOrders": 35,
+      "rating": 4.8,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 1
+    },
+    {
+      "username": "李娜",
+      "email": "lina@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+      "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+      "location": "上海市浦东新区",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "tags": [
+        "耐心细致",
+        "专业可靠",
+        "准时守信"
+      ],
+      "skills": [
+        "英语",
+        "雅思辅导",
+        "翻译",
+        "写作"
+      ],
+      "isVerified": true,
+      "reputationScore": 95,
+      "timeBalance": 256,
+      "completedOrders": 68,
+      "rating": 4.9,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 2
+    },
+    {
+      "username": "王强",
+      "email": "wangqiang@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=wangqiang",
+      "bio": "健身教练，国家二级运动员，擅长力量训练和营养指导。",
+      "location": "广东省深圳市南山区",
+      "latitude": 22.5431,
+      "longitude": 114.0579,
+      "tags": [
+        "高效快捷",
+        "认真负责"
+      ],
+      "skills": [
+        "健身",
+        "力量训练",
+        "营养指导",
+        "瑜伽"
+      ],
+      "isVerified": false,
+      "reputationScore": 88,
+      "timeBalance": 89,
+      "completedOrders": 42,
+      "rating": 4.7,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 3
+    },
+    {
+      "username": "刘芳",
+      "email": "liufang@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=liufang",
+      "bio": "美术老师，擅长素描、水彩、油画，儿童绘画教育经验丰富。",
+      "location": "四川省成都市武侯区",
+      "latitude": 30.5728,
+      "longitude": 104.0668,
+      "tags": [
+        "耐心细致",
+        "创意十足"
+      ],
+      "skills": [
+        "素描",
+        "水彩",
+        "油画",
+        "儿童绘画"
+      ],
+      "isVerified": true,
+      "reputationScore": 90,
+      "timeBalance": 156,
+      "completedOrders": 51,
+      "rating": 4.8,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 4
+    },
+    {
+      "username": "陈明",
+      "email": "chenming@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=chenming",
+      "bio": "全职吉他手，有 10 年演奏经验，擅长民谣和指弹吉他教学。",
+      "location": "陕西省西安市雁塔区",
+      "latitude": 34.3416,
+      "longitude": 108.9398,
+      "tags": [
+        "乐于助人",
+        "沟通顺畅"
+      ],
+      "skills": [
+        "吉他",
+        "民谣",
+        "指弹吉他",
+        "乐理"
+      ],
+      "isVerified": false,
+      "reputationScore": 86,
+      "timeBalance": 72,
+      "completedOrders": 28,
+      "rating": 4.6,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 5
+    },
+    {
+      "username": "赵雪",
+      "email": "zhaoxue@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoxue",
+      "bio": "心理咨询师，国家二级心理咨询师，擅长情绪管理和人际关系咨询。",
+      "location": "山东省青岛市市南区",
+      "latitude": 36.0671,
+      "longitude": 120.3826,
+      "tags": [
+        "耐心细致",
+        "专业可靠",
+        "乐于助人"
+      ],
+      "skills": [
+        "心理咨询",
+        "情绪管理",
+        "人际关系",
+        "职业规划"
+      ],
+      "isVerified": true,
+      "reputationScore": 94,
+      "timeBalance": 198,
+      "completedOrders": 76,
+      "rating": 4.9,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 6
+    },
+    {
+      "username": "孙磊",
+      "email": "sunlei@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=sunlei",
+      "bio": "资深厨师，曾在五星级酒店工作，擅长川菜和粤菜制作。",
+      "location": "广东省广州市天河区",
+      "latitude": 23.1291,
+      "longitude": 113.2644,
+      "tags": [
+        "专业可靠",
+        "创意十足"
+      ],
+      "skills": [
+        "烹饪",
+        "川菜",
+        "粤菜",
+        "烘焙"
+      ],
+      "isVerified": true,
+      "reputationScore": 89,
+      "timeBalance": 112,
+      "completedOrders": 39,
+      "rating": 4.7,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 7
+    },
+    {
+      "username": "周婷",
+      "email": "zhouting@example.com",
+      "passwordHash": "hash123",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhouting",
+      "bio": "资深 UI/UX 设计师，专注于移动端和 Web 界面设计。",
+      "location": "浙江省杭州市西湖区",
+      "latitude": 30.2741,
+      "longitude": 120.1551,
+      "tags": [
+        "创意十足",
+        "高效快捷",
+        "专业可靠"
+      ],
+      "skills": [
+        "UI设计",
+        "UX设计",
+        "Figma",
+        "Photoshop"
+      ],
+      "isVerified": true,
+      "reputationScore": 91,
+      "timeBalance": 167,
+      "completedOrders": 58,
+      "rating": 4.8,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 8
+    },
+    {
+      "reputationScore": 75,
+      "timeBalance": 10,
+      "completedOrders": 0,
+      "rating": 0,
+      "tags": [],
+      "isVerified": false,
+      "skills": [],
+      "latitude": 0,
+      "longitude": 0,
+      "username": "测试用户",
+      "email": "test@example.com",
+      "passwordHash": "dGVzdDEyMzQ1Ng==",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=测试用户",
+      "bio": "",
+      "location": "",
+      "id": 9,
+      "createdAt": "2026-06-18T08:18:24.621Z"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "title": "React 前端开发",
+      "description": "从基础到高级的 React 开发教学，包括 Hooks、状态管理、路由等核心概念。",
+      "category": "编程开发",
+      "tags": [
+        "React",
+        "JavaScript",
+        "前端"
+      ],
+      "hourlyRate": 8,
+      "serviceMode": "online",
+      "availableTime": "工作日 19:00-22:00",
+      "providerId": 1,
+      "rating": 4.5622449033912895,
+      "reviewCount": 20,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "张伟",
+        "email": "zhangwei@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangwei",
+        "bio": "资深前端工程师，擅长 React 和 Vue 开发，爱好摄影和徒步。",
+        "location": "北京市东城区",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "tags": [
+          "专业可靠",
+          "认真负责",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "JavaScript",
+          "React",
+          "TypeScript",
+          "摄影"
+        ],
+        "isVerified": true,
+        "reputationScore": 92,
+        "timeBalance": 128,
+        "completedOrders": 35,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 1
+      }
+    },
+    {
+      "id": 2,
+      "title": "雅思口语一对一",
+      "description": "针对雅思口语考试的针对性训练，提供真实场景模拟和评分反馈。",
+      "category": "语言学习",
+      "tags": [
+        "英语",
+        "雅思",
+        "口语"
+      ],
+      "hourlyRate": 10,
+      "serviceMode": "both",
+      "availableTime": "全天可约",
+      "providerId": 2,
+      "rating": 4.872052649327902,
+      "reviewCount": 9,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "李娜",
+        "email": "lina@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+        "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+        "location": "上海市浦东新区",
+        "latitude": 31.2304,
+        "longitude": 121.4737,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "准时守信"
+        ],
+        "skills": [
+          "英语",
+          "雅思辅导",
+          "翻译",
+          "写作"
+        ],
+        "isVerified": true,
+        "reputationScore": 95,
+        "timeBalance": 256,
+        "completedOrders": 68,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 2
+      }
+    },
+    {
+      "id": 3,
+      "title": "私人健身定制计划",
+      "description": "根据个人体质和目标，定制专属健身计划和饮食方案。",
+      "category": "运动健身",
+      "tags": [
+        "健身",
+        "减脂",
+        "增肌"
+      ],
+      "hourlyRate": 6,
+      "serviceMode": "offline",
+      "availableTime": "周一至周五 09:00-21:00",
+      "providerId": 3,
+      "rating": 4.423366975024946,
+      "reviewCount": 8,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "王强",
+        "email": "wangqiang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=wangqiang",
+        "bio": "健身教练，国家二级运动员，擅长力量训练和营养指导。",
+        "location": "广东省深圳市南山区",
+        "latitude": 22.5431,
+        "longitude": 114.0579,
+        "tags": [
+          "高效快捷",
+          "认真负责"
+        ],
+        "skills": [
+          "健身",
+          "力量训练",
+          "营养指导",
+          "瑜伽"
+        ],
+        "isVerified": false,
+        "reputationScore": 88,
+        "timeBalance": 89,
+        "completedOrders": 42,
+        "rating": 4.7,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 3
+      }
+    },
+    {
+      "id": 4,
+      "title": "水彩画入门课程",
+      "description": "零基础水彩画教学，从材料选择到作品创作的完整学习路径。",
+      "category": "艺术创作",
+      "tags": [
+        "水彩",
+        "绘画",
+        "艺术"
+      ],
+      "hourlyRate": 5,
+      "serviceMode": "both",
+      "availableTime": "周末全天",
+      "providerId": 4,
+      "rating": 4.5273558842180455,
+      "reviewCount": 27,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "刘芳",
+        "email": "liufang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=liufang",
+        "bio": "美术老师，擅长素描、水彩、油画，儿童绘画教育经验丰富。",
+        "location": "四川省成都市武侯区",
+        "latitude": 30.5728,
+        "longitude": 104.0668,
+        "tags": [
+          "耐心细致",
+          "创意十足"
+        ],
+        "skills": [
+          "素描",
+          "水彩",
+          "油画",
+          "儿童绘画"
+        ],
+        "isVerified": true,
+        "reputationScore": 90,
+        "timeBalance": 156,
+        "completedOrders": 51,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 4
+      }
+    },
+    {
+      "id": 5,
+      "title": "吉他弹唱速成班",
+      "description": "30 天学会吉他弹唱，掌握基础和弦和常用扫弦节奏。",
+      "category": "音乐教学",
+      "tags": [
+        "吉他",
+        "弹唱",
+        "民谣"
+      ],
+      "hourlyRate": 5,
+      "serviceMode": "online",
+      "availableTime": "周二、周四 20:00-22:00",
+      "providerId": 5,
+      "rating": 4.229693055364228,
+      "reviewCount": 28,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "陈明",
+        "email": "chenming@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=chenming",
+        "bio": "全职吉他手，有 10 年演奏经验，擅长民谣和指弹吉他教学。",
+        "location": "陕西省西安市雁塔区",
+        "latitude": 34.3416,
+        "longitude": 108.9398,
+        "tags": [
+          "乐于助人",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "吉他",
+          "民谣",
+          "指弹吉他",
+          "乐理"
+        ],
+        "isVerified": false,
+        "reputationScore": 86,
+        "timeBalance": 72,
+        "completedOrders": 28,
+        "rating": 4.6,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 5
+      }
+    },
+    {
+      "id": 6,
+      "title": "职场情绪管理咨询",
+      "description": "帮助应对职场压力和焦虑，建立健康的心理应对机制。",
+      "category": "心理咨询",
+      "tags": [
+        "心理咨询",
+        "职场",
+        "情绪管理"
+      ],
+      "hourlyRate": 12,
+      "serviceMode": "online",
+      "availableTime": "需提前预约",
+      "providerId": 6,
+      "rating": 4.65101949343579,
+      "reviewCount": 14,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "赵雪",
+        "email": "zhaoxue@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoxue",
+        "bio": "心理咨询师，国家二级心理咨询师，擅长情绪管理和人际关系咨询。",
+        "location": "山东省青岛市市南区",
+        "latitude": 36.0671,
+        "longitude": 120.3826,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "乐于助人"
+        ],
+        "skills": [
+          "心理咨询",
+          "情绪管理",
+          "人际关系",
+          "职业规划"
+        ],
+        "isVerified": true,
+        "reputationScore": 94,
+        "timeBalance": 198,
+        "completedOrders": 76,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 6
+      }
+    },
+    {
+      "id": 7,
+      "title": "正宗川菜教学",
+      "description": "手把手教你制作经典川菜，回锅肉、麻婆豆腐、水煮鱼等。",
+      "category": "美食烹饪",
+      "tags": [
+        "烹饪",
+        "川菜",
+        "家常菜"
+      ],
+      "hourlyRate": 7,
+      "serviceMode": "offline",
+      "availableTime": "周六 14:00-18:00",
+      "providerId": 7,
+      "rating": 4.5977386745353375,
+      "reviewCount": 34,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "孙磊",
+        "email": "sunlei@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=sunlei",
+        "bio": "资深厨师，曾在五星级酒店工作，擅长川菜和粤菜制作。",
+        "location": "广东省广州市天河区",
+        "latitude": 23.1291,
+        "longitude": 113.2644,
+        "tags": [
+          "专业可靠",
+          "创意十足"
+        ],
+        "skills": [
+          "烹饪",
+          "川菜",
+          "粤菜",
+          "烘焙"
+        ],
+        "isVerified": true,
+        "reputationScore": 89,
+        "timeBalance": 112,
+        "completedOrders": 39,
+        "rating": 4.7,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 7
+      }
+    },
+    {
+      "id": 8,
+      "title": "移动端 UI 设计实战",
+      "description": "从 0 到 1 完成 App 界面设计，掌握 Figma 和设计规范。",
+      "category": "设计创意",
+      "tags": [
+        "UI设计",
+        "Figma",
+        "移动端"
+      ],
+      "hourlyRate": 9,
+      "serviceMode": "online",
+      "availableTime": "工作日晚上",
+      "providerId": 8,
+      "rating": 4.545724500401143,
+      "reviewCount": 12,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "周婷",
+        "email": "zhouting@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhouting",
+        "bio": "资深 UI/UX 设计师，专注于移动端和 Web 界面设计。",
+        "location": "浙江省杭州市西湖区",
+        "latitude": 30.2741,
+        "longitude": 120.1551,
+        "tags": [
+          "创意十足",
+          "高效快捷",
+          "专业可靠"
+        ],
+        "skills": [
+          "UI设计",
+          "UX设计",
+          "Figma",
+          "Photoshop"
+        ],
+        "isVerified": true,
+        "reputationScore": 91,
+        "timeBalance": 167,
+        "completedOrders": 58,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 8
+      }
+    },
+    {
+      "id": 9,
+      "title": "TypeScript 进阶",
+      "description": "深入学习 TypeScript 高级类型、泛型、装饰器等特性。",
+      "category": "编程开发",
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "类型系统"
+      ],
+      "hourlyRate": 9,
+      "serviceMode": "online",
+      "availableTime": "周一、周三 20:00-22:00",
+      "providerId": 1,
+      "rating": 4.120215136842143,
+      "reviewCount": 20,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "张伟",
+        "email": "zhangwei@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangwei",
+        "bio": "资深前端工程师，擅长 React 和 Vue 开发，爱好摄影和徒步。",
+        "location": "北京市东城区",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "tags": [
+          "专业可靠",
+          "认真负责",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "JavaScript",
+          "React",
+          "TypeScript",
+          "摄影"
+        ],
+        "isVerified": true,
+        "reputationScore": 92,
+        "timeBalance": 128,
+        "completedOrders": 35,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 1
+      }
+    },
+    {
+      "id": 10,
+      "title": "商务英语写作",
+      "description": "提升商务邮件、报告、提案的英文写作能力和专业表达。",
+      "category": "语言学习",
+      "tags": [
+        "英语",
+        "商务",
+        "写作"
+      ],
+      "hourlyRate": 8,
+      "serviceMode": "online",
+      "availableTime": "工作日白天",
+      "providerId": 2,
+      "rating": 4.219029504650412,
+      "reviewCount": 15,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "李娜",
+        "email": "lina@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+        "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+        "location": "上海市浦东新区",
+        "latitude": 31.2304,
+        "longitude": 121.4737,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "准时守信"
+        ],
+        "skills": [
+          "英语",
+          "雅思辅导",
+          "翻译",
+          "写作"
+        ],
+        "isVerified": true,
+        "reputationScore": 95,
+        "timeBalance": 256,
+        "completedOrders": 68,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 2
+      }
+    },
+    {
+      "id": 11,
+      "title": "瑜伽基础课",
+      "description": "适合初学者的瑜伽练习，改善体态，舒缓身心。",
+      "category": "运动健身",
+      "tags": [
+        "瑜伽",
+        "塑形",
+        "放松"
+      ],
+      "hourlyRate": 4,
+      "serviceMode": "both",
+      "availableTime": "每日 07:00-09:00",
+      "providerId": 3,
+      "rating": 4.9487797710507895,
+      "reviewCount": 30,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "王强",
+        "email": "wangqiang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=wangqiang",
+        "bio": "健身教练，国家二级运动员，擅长力量训练和营养指导。",
+        "location": "广东省深圳市南山区",
+        "latitude": 22.5431,
+        "longitude": 114.0579,
+        "tags": [
+          "高效快捷",
+          "认真负责"
+        ],
+        "skills": [
+          "健身",
+          "力量训练",
+          "营养指导",
+          "瑜伽"
+        ],
+        "isVerified": false,
+        "reputationScore": 88,
+        "timeBalance": 89,
+        "completedOrders": 42,
+        "rating": 4.7,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 3
+      }
+    },
+    {
+      "id": 12,
+      "title": "素描基础训练",
+      "description": "系统学习素描基础技法，光影、透视、结构全掌握。",
+      "category": "艺术创作",
+      "tags": [
+        "素描",
+        "绘画",
+        "基础"
+      ],
+      "hourlyRate": 5,
+      "serviceMode": "offline",
+      "availableTime": "周日全天",
+      "providerId": 4,
+      "rating": 4.782350406422484,
+      "reviewCount": 33,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "provider": {
+        "username": "刘芳",
+        "email": "liufang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=liufang",
+        "bio": "美术老师，擅长素描、水彩、油画，儿童绘画教育经验丰富。",
+        "location": "四川省成都市武侯区",
+        "latitude": 30.5728,
+        "longitude": 104.0668,
+        "tags": [
+          "耐心细致",
+          "创意十足"
+        ],
+        "skills": [
+          "素描",
+          "水彩",
+          "油画",
+          "儿童绘画"
+        ],
+        "isVerified": true,
+        "reputationScore": 90,
+        "timeBalance": 156,
+        "completedOrders": 51,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 4
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "开发个人博客网站",
+      "description": "需要使用 React + TypeScript 开发一个个人博客网站，包含文章列表、详情页、搜索功能。",
+      "category": "编程开发",
+      "tags": [
+        "React",
+        "TypeScript",
+        "博客"
+      ],
+      "budget": 40,
+      "deadline": "2025-08-01",
+      "urgency": "medium",
+      "requesterId": 2,
+      "status": "open",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "李娜",
+        "email": "lina@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+        "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+        "location": "上海市浦东新区",
+        "latitude": 31.2304,
+        "longitude": 121.4737,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "准时守信"
+        ],
+        "skills": [
+          "英语",
+          "雅思辅导",
+          "翻译",
+          "写作"
+        ],
+        "isVerified": true,
+        "reputationScore": 95,
+        "timeBalance": 256,
+        "completedOrders": 68,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 2
+      }
+    },
+    {
+      "id": 2,
+      "title": "翻译英文技术文档",
+      "description": "有一份约 5000 字的英文技术文档需要翻译成中文，要求专业准确。",
+      "category": "语言学习",
+      "tags": [
+        "翻译",
+        "英语",
+        "技术文档"
+      ],
+      "budget": 50,
+      "deadline": "2025-07-25",
+      "urgency": "high",
+      "requesterId": 1,
+      "status": "open",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "张伟",
+        "email": "zhangwei@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangwei",
+        "bio": "资深前端工程师，擅长 React 和 Vue 开发，爱好摄影和徒步。",
+        "location": "北京市东城区",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "tags": [
+          "专业可靠",
+          "认真负责",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "JavaScript",
+          "React",
+          "TypeScript",
+          "摄影"
+        ],
+        "isVerified": true,
+        "reputationScore": 92,
+        "timeBalance": 128,
+        "completedOrders": 35,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 1
+      }
+    },
+    {
+      "id": 3,
+      "title": "定制健身减脂计划",
+      "description": "身高 175cm，体重 85kg，希望在 3 个月内减脂 10kg，需要专业的健身和饮食计划。",
+      "category": "运动健身",
+      "tags": [
+        "健身",
+        "减脂",
+        "营养"
+      ],
+      "budget": 24,
+      "deadline": "2025-07-30",
+      "urgency": "low",
+      "requesterId": 5,
+      "status": "open",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "陈明",
+        "email": "chenming@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=chenming",
+        "bio": "全职吉他手，有 10 年演奏经验，擅长民谣和指弹吉他教学。",
+        "location": "陕西省西安市雁塔区",
+        "latitude": 34.3416,
+        "longitude": 108.9398,
+        "tags": [
+          "乐于助人",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "吉他",
+          "民谣",
+          "指弹吉他",
+          "乐理"
+        ],
+        "isVerified": false,
+        "reputationScore": 86,
+        "timeBalance": 72,
+        "completedOrders": 28,
+        "rating": 4.6,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 5
+      }
+    },
+    {
+      "id": 4,
+      "title": "设计公司 Logo",
+      "description": "初创公司需要一个简洁现代的 Logo，用于网站和名片。",
+      "category": "设计创意",
+      "tags": [
+        "Logo设计",
+        "品牌设计",
+        "Figma"
+      ],
+      "budget": 36,
+      "deadline": "2025-07-28",
+      "urgency": "medium",
+      "requesterId": 7,
+      "status": "in_progress",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "孙磊",
+        "email": "sunlei@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=sunlei",
+        "bio": "资深厨师，曾在五星级酒店工作，擅长川菜和粤菜制作。",
+        "location": "广东省广州市天河区",
+        "latitude": 23.1291,
+        "longitude": 113.2644,
+        "tags": [
+          "专业可靠",
+          "创意十足"
+        ],
+        "skills": [
+          "烹饪",
+          "川菜",
+          "粤菜",
+          "烘焙"
+        ],
+        "isVerified": true,
+        "reputationScore": 89,
+        "timeBalance": 112,
+        "completedOrders": 39,
+        "rating": 4.7,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 7
+      }
+    },
+    {
+      "id": 5,
+      "title": "学吉他弹唱 10 首歌",
+      "description": "零基础，想学会用吉他弹唱 10 首流行歌曲。",
+      "category": "音乐教学",
+      "tags": [
+        "吉他",
+        "弹唱",
+        "流行"
+      ],
+      "budget": 60,
+      "deadline": "2025-09-01",
+      "urgency": "low",
+      "requesterId": 8,
+      "status": "open",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "周婷",
+        "email": "zhouting@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhouting",
+        "bio": "资深 UI/UX 设计师，专注于移动端和 Web 界面设计。",
+        "location": "浙江省杭州市西湖区",
+        "latitude": 30.2741,
+        "longitude": 120.1551,
+        "tags": [
+          "创意十足",
+          "高效快捷",
+          "专业可靠"
+        ],
+        "skills": [
+          "UI设计",
+          "UX设计",
+          "Figma",
+          "Photoshop"
+        ],
+        "isVerified": true,
+        "reputationScore": 91,
+        "timeBalance": 167,
+        "completedOrders": 58,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 8
+      }
+    },
+    {
+      "id": 6,
+      "title": "儿童绘画启蒙教育",
+      "description": "孩子 6 岁，希望培养绘画兴趣，需要有耐心的老师进行启蒙教学。",
+      "category": "艺术创作",
+      "tags": [
+        "儿童绘画",
+        "启蒙",
+        "兴趣培养"
+      ],
+      "budget": 32,
+      "deadline": "2025-08-15",
+      "urgency": "medium",
+      "requesterId": 3,
+      "status": "in_progress",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "王强",
+        "email": "wangqiang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=wangqiang",
+        "bio": "健身教练，国家二级运动员，擅长力量训练和营养指导。",
+        "location": "广东省深圳市南山区",
+        "latitude": 22.5431,
+        "longitude": 114.0579,
+        "tags": [
+          "高效快捷",
+          "认真负责"
+        ],
+        "skills": [
+          "健身",
+          "力量训练",
+          "营养指导",
+          "瑜伽"
+        ],
+        "isVerified": false,
+        "reputationScore": 88,
+        "timeBalance": 89,
+        "completedOrders": 42,
+        "rating": 4.7,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 3
+      }
+    },
+    {
+      "id": 7,
+      "title": "职场人际关系咨询",
+      "description": "最近在工作中遇到一些人际冲突，希望获得专业的咨询建议。",
+      "category": "心理咨询",
+      "tags": [
+        "心理咨询",
+        "职场",
+        "人际关系"
+      ],
+      "budget": 36,
+      "deadline": "2025-07-22",
+      "urgency": "high",
+      "requesterId": 4,
+      "status": "open",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "刘芳",
+        "email": "liufang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=liufang",
+        "bio": "美术老师，擅长素描、水彩、油画，儿童绘画教育经验丰富。",
+        "location": "四川省成都市武侯区",
+        "latitude": 30.5728,
+        "longitude": 104.0668,
+        "tags": [
+          "耐心细致",
+          "创意十足"
+        ],
+        "skills": [
+          "素描",
+          "水彩",
+          "油画",
+          "儿童绘画"
+        ],
+        "isVerified": true,
+        "reputationScore": 90,
+        "timeBalance": 156,
+        "completedOrders": 51,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 4
+      }
+    },
+    {
+      "id": 8,
+      "title": "学习烘焙基础",
+      "description": "想学习烘焙入门，能做饼干、蛋糕、面包等基础点心。",
+      "category": "美食烹饪",
+      "tags": [
+        "烘焙",
+        "甜点",
+        "入门"
+      ],
+      "budget": 28,
+      "deadline": "2025-08-10",
+      "urgency": "low",
+      "requesterId": 6,
+      "status": "in_progress",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "requester": {
+        "username": "赵雪",
+        "email": "zhaoxue@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoxue",
+        "bio": "心理咨询师，国家二级心理咨询师，擅长情绪管理和人际关系咨询。",
+        "location": "山东省青岛市市南区",
+        "latitude": 36.0671,
+        "longitude": 120.3826,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "乐于助人"
+        ],
+        "skills": [
+          "心理咨询",
+          "情绪管理",
+          "人际关系",
+          "职业规划"
+        ],
+        "isVerified": true,
+        "reputationScore": 94,
+        "timeBalance": 198,
+        "completedOrders": 76,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 6
+      }
+    }
+  ],
+  "orders": [
+    {
+      "type": "skill_purchase",
+      "skillId": 1,
+      "requesterId": 2,
+      "providerId": 1,
+      "totalAmount": 16,
+      "amount": 16,
+      "status": "completed",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed_pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "约定每周二、周四上课",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 1,
+      "skill": {
+        "id": 1,
+        "title": "React 前端开发",
+        "description": "从基础到高级的 React 开发教学，包括 Hooks、状态管理、路由等核心概念。",
+        "category": "编程开发",
+        "tags": [
+          "React",
+          "JavaScript",
+          "前端"
+        ],
+        "hourlyRate": 8,
+        "serviceMode": "online",
+        "availableTime": "工作日 19:00-22:00",
+        "providerId": 1,
+        "rating": 4.5622449033912895,
+        "reviewCount": 20,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "provider": {
+          "username": "张伟",
+          "email": "zhangwei@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangwei",
+          "bio": "资深前端工程师，擅长 React 和 Vue 开发，爱好摄影和徒步。",
+          "location": "北京市东城区",
+          "latitude": 39.9042,
+          "longitude": 116.4074,
+          "tags": [
+            "专业可靠",
+            "认真负责",
+            "沟通顺畅"
+          ],
+          "skills": [
+            "JavaScript",
+            "React",
+            "TypeScript",
+            "摄影"
+          ],
+          "isVerified": true,
+          "reputationScore": 92,
+          "timeBalance": 128,
+          "completedOrders": 35,
+          "rating": 4.8,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 1
+        }
+      }
+    },
+    {
+      "type": "task_accept",
+      "taskId": 1,
+      "requesterId": 2,
+      "providerId": 1,
+      "totalAmount": 40,
+      "amount": 40,
+      "status": "in_progress",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "两周内完成",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 2,
+      "task": {
+        "id": 1,
+        "title": "开发个人博客网站",
+        "description": "需要使用 React + TypeScript 开发一个个人博客网站，包含文章列表、详情页、搜索功能。",
+        "category": "编程开发",
+        "tags": [
+          "React",
+          "TypeScript",
+          "博客"
+        ],
+        "budget": 40,
+        "deadline": "2025-08-01",
+        "urgency": "medium",
+        "requesterId": 2,
+        "status": "open",
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "requester": {
+          "username": "李娜",
+          "email": "lina@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+          "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+          "location": "上海市浦东新区",
+          "latitude": 31.2304,
+          "longitude": 121.4737,
+          "tags": [
+            "耐心细致",
+            "专业可靠",
+            "准时守信"
+          ],
+          "skills": [
+            "英语",
+            "雅思辅导",
+            "翻译",
+            "写作"
+          ],
+          "isVerified": true,
+          "reputationScore": 95,
+          "timeBalance": 256,
+          "completedOrders": 68,
+          "rating": 4.9,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 2
+        }
+      }
+    },
+    {
+      "type": "skill_purchase",
+      "skillId": 2,
+      "requesterId": 3,
+      "providerId": 2,
+      "totalAmount": 30,
+      "amount": 30,
+      "status": "completed",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed_pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "雅思口语一对一 3 节课",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 3,
+      "skill": {
+        "id": 2,
+        "title": "雅思口语一对一",
+        "description": "针对雅思口语考试的针对性训练，提供真实场景模拟和评分反馈。",
+        "category": "语言学习",
+        "tags": [
+          "英语",
+          "雅思",
+          "口语"
+        ],
+        "hourlyRate": 10,
+        "serviceMode": "both",
+        "availableTime": "全天可约",
+        "providerId": 2,
+        "rating": 4.872052649327902,
+        "reviewCount": 9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "provider": {
+          "username": "李娜",
+          "email": "lina@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+          "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+          "location": "上海市浦东新区",
+          "latitude": 31.2304,
+          "longitude": 121.4737,
+          "tags": [
+            "耐心细致",
+            "专业可靠",
+            "准时守信"
+          ],
+          "skills": [
+            "英语",
+            "雅思辅导",
+            "翻译",
+            "写作"
+          ],
+          "isVerified": true,
+          "reputationScore": 95,
+          "timeBalance": 256,
+          "completedOrders": 68,
+          "rating": 4.9,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 2
+        }
+      }
+    },
+    {
+      "type": "skill_purchase",
+      "skillId": 3,
+      "requesterId": 4,
+      "providerId": 3,
+      "totalAmount": 12,
+      "amount": 12,
+      "status": "pending",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "想先咨询一下",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 4,
+      "skill": {
+        "id": 3,
+        "title": "私人健身定制计划",
+        "description": "根据个人体质和目标，定制专属健身计划和饮食方案。",
+        "category": "运动健身",
+        "tags": [
+          "健身",
+          "减脂",
+          "增肌"
+        ],
+        "hourlyRate": 6,
+        "serviceMode": "offline",
+        "availableTime": "周一至周五 09:00-21:00",
+        "providerId": 3,
+        "rating": 4.423366975024946,
+        "reviewCount": 8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "provider": {
+          "username": "王强",
+          "email": "wangqiang@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=wangqiang",
+          "bio": "健身教练，国家二级运动员，擅长力量训练和营养指导。",
+          "location": "广东省深圳市南山区",
+          "latitude": 22.5431,
+          "longitude": 114.0579,
+          "tags": [
+            "高效快捷",
+            "认真负责"
+          ],
+          "skills": [
+            "健身",
+            "力量训练",
+            "营养指导",
+            "瑜伽"
+          ],
+          "isVerified": false,
+          "reputationScore": 88,
+          "timeBalance": 89,
+          "completedOrders": 42,
+          "rating": 4.7,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 3
+        }
+      }
+    },
+    {
+      "type": "task_accept",
+      "taskId": 3,
+      "requesterId": 5,
+      "providerId": 3,
+      "totalAmount": 24,
+      "amount": 24,
+      "status": "completed_pending",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed_pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "计划已完成，等待确认",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 5,
+      "task": {
+        "id": 3,
+        "title": "定制健身减脂计划",
+        "description": "身高 175cm，体重 85kg，希望在 3 个月内减脂 10kg，需要专业的健身和饮食计划。",
+        "category": "运动健身",
+        "tags": [
+          "健身",
+          "减脂",
+          "营养"
+        ],
+        "budget": 24,
+        "deadline": "2025-07-30",
+        "urgency": "low",
+        "requesterId": 5,
+        "status": "open",
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "requester": {
+          "username": "陈明",
+          "email": "chenming@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=chenming",
+          "bio": "全职吉他手，有 10 年演奏经验，擅长民谣和指弹吉他教学。",
+          "location": "陕西省西安市雁塔区",
+          "latitude": 34.3416,
+          "longitude": 108.9398,
+          "tags": [
+            "乐于助人",
+            "沟通顺畅"
+          ],
+          "skills": [
+            "吉他",
+            "民谣",
+            "指弹吉他",
+            "乐理"
+          ],
+          "isVerified": false,
+          "reputationScore": 86,
+          "timeBalance": 72,
+          "completedOrders": 28,
+          "rating": 4.6,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 5
+        }
+      }
+    },
+    {
+      "type": "skill_purchase",
+      "skillId": 8,
+      "requesterId": 1,
+      "providerId": 8,
+      "totalAmount": 27,
+      "amount": 27,
+      "status": "in_progress",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "UI 设计项目合作",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 6,
+      "skill": {
+        "id": 8,
+        "title": "移动端 UI 设计实战",
+        "description": "从 0 到 1 完成 App 界面设计，掌握 Figma 和设计规范。",
+        "category": "设计创意",
+        "tags": [
+          "UI设计",
+          "Figma",
+          "移动端"
+        ],
+        "hourlyRate": 9,
+        "serviceMode": "online",
+        "availableTime": "工作日晚上",
+        "providerId": 8,
+        "rating": 4.545724500401143,
+        "reviewCount": 12,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "provider": {
+          "username": "周婷",
+          "email": "zhouting@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhouting",
+          "bio": "资深 UI/UX 设计师，专注于移动端和 Web 界面设计。",
+          "location": "浙江省杭州市西湖区",
+          "latitude": 30.2741,
+          "longitude": 120.1551,
+          "tags": [
+            "创意十足",
+            "高效快捷",
+            "专业可靠"
+          ],
+          "skills": [
+            "UI设计",
+            "UX设计",
+            "Figma",
+            "Photoshop"
+          ],
+          "isVerified": true,
+          "reputationScore": 91,
+          "timeBalance": 167,
+          "completedOrders": 58,
+          "rating": 4.8,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 8
+        }
+      }
+    },
+    {
+      "type": "skill_purchase",
+      "skillId": 6,
+      "requesterId": 5,
+      "providerId": 6,
+      "totalAmount": 24,
+      "amount": 24,
+      "status": "completed",
+      "statusHistory": [
+        {
+          "status": "pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed_pending",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        },
+        {
+          "status": "completed",
+          "timestamp": "2026-06-18T08:13:18.329Z"
+        }
+      ],
+      "note": "两次咨询",
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "updatedAt": "2026-06-18T08:13:18.329Z",
+      "id": 7,
+      "skill": {
+        "id": 6,
+        "title": "职场情绪管理咨询",
+        "description": "帮助应对职场压力和焦虑，建立健康的心理应对机制。",
+        "category": "心理咨询",
+        "tags": [
+          "心理咨询",
+          "职场",
+          "情绪管理"
+        ],
+        "hourlyRate": 12,
+        "serviceMode": "online",
+        "availableTime": "需提前预约",
+        "providerId": 6,
+        "rating": 4.65101949343579,
+        "reviewCount": 14,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "provider": {
+          "username": "赵雪",
+          "email": "zhaoxue@example.com",
+          "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoxue",
+          "bio": "心理咨询师，国家二级心理咨询师，擅长情绪管理和人际关系咨询。",
+          "location": "山东省青岛市市南区",
+          "latitude": 36.0671,
+          "longitude": 120.3826,
+          "tags": [
+            "耐心细致",
+            "专业可靠",
+            "乐于助人"
+          ],
+          "skills": [
+            "心理咨询",
+            "情绪管理",
+            "人际关系",
+            "职业规划"
+          ],
+          "isVerified": true,
+          "reputationScore": 94,
+          "timeBalance": 198,
+          "completedOrders": 76,
+          "rating": 4.9,
+          "createdAt": "2026-06-18T08:13:18.329Z",
+          "id": 6
+        }
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "orderId": 1,
+      "reviewerId": 2,
+      "revieweeId": 1,
+      "rating": 5,
+      "comment": "老师讲解非常清晰，知识点覆盖全面，收获很大！",
+      "content": "老师讲解非常清晰，知识点覆盖全面，收获很大！",
+      "tags": [
+        "讲解清晰",
+        "专业",
+        "准时"
+      ],
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 1,
+      "reviewer": {
+        "username": "李娜",
+        "email": "lina@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+        "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+        "location": "上海市浦东新区",
+        "latitude": 31.2304,
+        "longitude": 121.4737,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "准时守信"
+        ],
+        "skills": [
+          "英语",
+          "雅思辅导",
+          "翻译",
+          "写作"
+        ],
+        "isVerified": true,
+        "reputationScore": 95,
+        "timeBalance": 256,
+        "completedOrders": 68,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 2
+      },
+      "reviewee": {
+        "username": "张伟",
+        "email": "zhangwei@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangwei",
+        "bio": "资深前端工程师，擅长 React 和 Vue 开发，爱好摄影和徒步。",
+        "location": "北京市东城区",
+        "latitude": 39.9042,
+        "longitude": 116.4074,
+        "tags": [
+          "专业可靠",
+          "认真负责",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "JavaScript",
+          "React",
+          "TypeScript",
+          "摄影"
+        ],
+        "isVerified": true,
+        "reputationScore": 92,
+        "timeBalance": 128,
+        "completedOrders": 35,
+        "rating": 4.8,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 1
+      }
+    },
+    {
+      "orderId": 3,
+      "reviewerId": 3,
+      "revieweeId": 2,
+      "rating": 5,
+      "comment": "李老师非常专业，口语进步很明显，强烈推荐！",
+      "content": "李老师非常专业，口语进步很明显，强烈推荐！",
+      "tags": [
+        "专业",
+        "耐心",
+        "效果好"
+      ],
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 2,
+      "reviewer": {
+        "username": "王强",
+        "email": "wangqiang@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=wangqiang",
+        "bio": "健身教练，国家二级运动员，擅长力量训练和营养指导。",
+        "location": "广东省深圳市南山区",
+        "latitude": 22.5431,
+        "longitude": 114.0579,
+        "tags": [
+          "高效快捷",
+          "认真负责"
+        ],
+        "skills": [
+          "健身",
+          "力量训练",
+          "营养指导",
+          "瑜伽"
+        ],
+        "isVerified": false,
+        "reputationScore": 88,
+        "timeBalance": 89,
+        "completedOrders": 42,
+        "rating": 4.7,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 3
+      },
+      "reviewee": {
+        "username": "李娜",
+        "email": "lina@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=lina",
+        "bio": "英语专业八级，雅思 8.5，有 5 年英语教学经验。",
+        "location": "上海市浦东新区",
+        "latitude": 31.2304,
+        "longitude": 121.4737,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "准时守信"
+        ],
+        "skills": [
+          "英语",
+          "雅思辅导",
+          "翻译",
+          "写作"
+        ],
+        "isVerified": true,
+        "reputationScore": 95,
+        "timeBalance": 256,
+        "completedOrders": 68,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 2
+      }
+    },
+    {
+      "orderId": 7,
+      "reviewerId": 5,
+      "revieweeId": 6,
+      "rating": 4,
+      "comment": "咨询很有帮助，学会了很多调节情绪的方法。",
+      "content": "咨询很有帮助，学会了很多调节情绪的方法。",
+      "tags": [
+        "有耐心",
+        "有帮助"
+      ],
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 3,
+      "reviewer": {
+        "username": "陈明",
+        "email": "chenming@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=chenming",
+        "bio": "全职吉他手，有 10 年演奏经验，擅长民谣和指弹吉他教学。",
+        "location": "陕西省西安市雁塔区",
+        "latitude": 34.3416,
+        "longitude": 108.9398,
+        "tags": [
+          "乐于助人",
+          "沟通顺畅"
+        ],
+        "skills": [
+          "吉他",
+          "民谣",
+          "指弹吉他",
+          "乐理"
+        ],
+        "isVerified": false,
+        "reputationScore": 86,
+        "timeBalance": 72,
+        "completedOrders": 28,
+        "rating": 4.6,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 5
+      },
+      "reviewee": {
+        "username": "赵雪",
+        "email": "zhaoxue@example.com",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhaoxue",
+        "bio": "心理咨询师，国家二级心理咨询师，擅长情绪管理和人际关系咨询。",
+        "location": "山东省青岛市市南区",
+        "latitude": 36.0671,
+        "longitude": 120.3826,
+        "tags": [
+          "耐心细致",
+          "专业可靠",
+          "乐于助人"
+        ],
+        "skills": [
+          "心理咨询",
+          "情绪管理",
+          "人际关系",
+          "职业规划"
+        ],
+        "isVerified": true,
+        "reputationScore": 94,
+        "timeBalance": 198,
+        "completedOrders": 76,
+        "rating": 4.9,
+        "createdAt": "2026-06-18T08:13:18.329Z",
+        "id": 6
+      }
+    }
+  ],
+  "transactions": [
+    {
+      "userId": 1,
+      "type": "income",
+      "amount": 16,
+      "balanceAfter": 128,
+      "description": "订单完成收入",
+      "orderId": 1,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 1
+    },
+    {
+      "userId": 2,
+      "type": "expense",
+      "amount": 16,
+      "balanceAfter": 240,
+      "description": "购买服务支出",
+      "orderId": 1,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 2
+    },
+    {
+      "userId": 2,
+      "type": "income",
+      "amount": 30,
+      "balanceAfter": 256,
+      "description": "订单完成收入",
+      "orderId": 3,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 3
+    },
+    {
+      "userId": 3,
+      "type": "expense",
+      "amount": 30,
+      "balanceAfter": 89,
+      "description": "购买服务支出",
+      "orderId": 3,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 4
+    },
+    {
+      "userId": 6,
+      "type": "income",
+      "amount": 24,
+      "balanceAfter": 198,
+      "description": "订单完成收入",
+      "orderId": 7,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 5
+    },
+    {
+      "userId": 5,
+      "type": "expense",
+      "amount": 24,
+      "balanceAfter": 72,
+      "description": "购买服务支出",
+      "orderId": 7,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 6
+    },
+    {
+      "userId": 4,
+      "type": "frozen",
+      "amount": 12,
+      "balanceAfter": 144,
+      "description": "订单冻结金额",
+      "orderId": 4,
+      "createdAt": "2026-06-18T08:13:18.329Z",
+      "id": 7
+    }
+  ],
+  "nextIds": {
+    "users": 10,
+    "skills": 13,
+    "tasks": 9,
+    "orders": 8,
+    "reviews": 4,
+    "transactions": 8
+  }
+}
